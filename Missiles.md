@@ -9,7 +9,7 @@ These are neither as fast as Lightning Speed Missiles nor as destructive as Heav
 - [Catapult](/ZeroniaServer/RocketRiders/wiki/Catapult) - Once it contacts a wall, it launches 2 TNT blocks out. You can also launch TNT by breaking the back slime block.
 - [Chronullifier](/ZeroniaServer/RocketRiders/wiki/Chronullifier) - Uses a unique observer engine with the same speed as non-observer engines.
 - [Citadel](/ZeroniaServer/RocketRiders/wiki/Citadel) - Good for surprise attacks. You can climb inside the missile using the trapdoor on top of it.
-- [Elder Guardian](/ZeroniaServer/RocketRiders/wiki/Elder-Guardian) - An upgrade from the original Guardian in _Missile Wars_, the Elder Guardian is bigger and covers the TNT better.
+- [Elder Guardian](/ZeroniaServer/RocketRiders/wiki/Elder-Guardian) - An upgrade from the Guardian in _Missile Wars_, the Elder Guardian is bigger and covers the TNT better.
 - [Gemini](/ZeroniaServer/RocketRiders/wiki/Gemini) - A twin missile. If one side is stopped, the other side of the missile will keep going.
 - [Lifter](/ZeroniaServer/RocketRiders/wiki/Lifter) - Lifts its warhead up by 3 blocks when it hits an obstacle.
 - [Slasher](/ZeroniaServer/RocketRiders/wiki/Slasher) - A glass-encased missile with not much TNT. It can slash straight through Shields.
