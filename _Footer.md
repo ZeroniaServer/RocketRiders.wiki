@@ -1,7 +1,1 @@
-- [Home](#Home)
-- [Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles)
-  - [Normal Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#normal-damage-missiles)
-    - [TomaTwo](/Missiles)
-  - [Heavy Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#heavy-damage-missiles)
-  - [Lightning Speed Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#lightning-speed-missiles)
-  - [Special Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#special-missiles)
+This wiki is managed by Evtema3 of the Zeronia Development Team. For any inquiries, please reach out to <code>Evtema3#8705</code> via Discord.
