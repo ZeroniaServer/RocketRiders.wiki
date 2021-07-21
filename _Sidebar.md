@@ -71,9 +71,9 @@
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Normal-Mode">Normal Mode</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Powerups-Mode">Powerups Mode</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Swap-Mode">Swap Mode</a></li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/CTF-Mode">Capture the Flag Mode</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Capture-the-Flag-Mode">Capture the Flag Mode</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Chase-Mode">Chase Mode</a></li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/Duel-Mode">1v1 Duel Mode</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/1v1-Duel-Mode">1v1 Duel Mode</a></li>
     </ul>
 </details>
 <details>
@@ -102,7 +102,7 @@
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Tips">Tips</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Splash-Messages">Splash Messages</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Parkour">Parkour</a></li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/Missile-Display">Missile Display Area</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Missile-Display-Area">Missile Display Area</a></li>
     </ul>
 </details>
 <details>
