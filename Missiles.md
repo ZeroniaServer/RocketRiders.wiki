@@ -12,7 +12,7 @@ These are neither as fast as Lightning Speed Missiles nor as destructive as Heav
 - [Elder Guardian](/ZeroniaServer/RocketRiders/wiki/Elder-Guardian) - An upgrade from the original Guardian in _Missile Wars_, the Elder Guardian is bigger and covers the TNT better.
 - [Gemini](/ZeroniaServer/RocketRiders/wiki/Gemini) - A twin missile. If one side is stopped, the other side of the missile will keep going.
 - [Lifter](/ZeroniaServer/RocketRiders/wiki/Lifter) - Lifts its warhead up by 3 blocks when it hits an obstacle.
-- [Slasher](/ZeroniaServer/RocketRiders/wiki/Slasher) - A glass-encased missile with not much TNT. It can slash straight through shields.
+- [Slasher](/ZeroniaServer/RocketRiders/wiki/Slasher) - A glass-encased missile with not much TNT. It can slash straight through Shields.
 - [TomaTwo](/ZeroniaServer/RocketRiders/wiki/TomaTwo) - A missile inspired by the Tomahawk from _Missile Wars_. This missile uses an observer engine.
 
 ## Heavy Damage Missiles
