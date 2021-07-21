@@ -112,7 +112,7 @@
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Item-RNG">Item RNG</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Missile-Spawning">Missile Spawning</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Arena-Clearing">Arena Clearing</a></li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/Gamemode Datapacks">Gamemode Datapacks</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Gamemode-Datapacks">Gamemode Datapacks</a></li>
     </ul>
 </details>
 <a href="/ZeroniaServer/RocketRiders/wiki/Credits">Credits</a>
