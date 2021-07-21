@@ -1,7 +1,12 @@
-![RR Logo](https://i.imgur.com/3k1nPtb.png)
+## 🚀 Welcome to the Rocket Riders Wiki! 🚀
 
-## Welcome to the Rocket Riders Wiki!
+Rocket Riders is a reimagination of Sethbling and Cubehamster's _Missile Wars_ (2014), featuring all new missiles, utility items, custom achievements, challenging gamemodes and modifiers, and tons more ways to customize your gameplay!
 
-Rocket Riders is a reimagination of Sethbling and Cubehamster's Missile Wars (2014), featuring all new missiles, utility items, custom achievements, challenging gamemodes and modifiers, and tons more ways to customize your gameplay!
+This is a comprehensive resource for official information about all of the content Rocket Riders has to offer.
 
-This is a comprehensive resource for information about all of the new content Rocket Riders has to offer. Click on individual pages/categories to learn more about each part of the game!
+Click on individual pages/categories to learn more about each part of the game!
+
+
+***
+
+This wiki is managed by Evtema3 of the Zeronia Development Team. For any inquiries, please reach out to `Evtema3#8705` via Discord.
