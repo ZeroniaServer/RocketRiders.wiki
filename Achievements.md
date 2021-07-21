@@ -45,4 +45,4 @@ Rocket Riders has **38\* custom achievements** to earn as you play! Below is a c
 - **Traveler**: Reach the enemy base and then return to your base without dying.
 - **Volcanic Hatred**: Kill an enemy with a [Lava Splash](/ZeroniaServer/RocketRiders/wiki/Powerups-Mode#lava-splash) in [Powerups Mode](/ZeroniaServer/RocketRiders/wiki/Powerups-Mode).
 
-_*Did you only count 37? That's because there's 1 hidden achievement. See if you can find it!_
+_*Did you only count 37 achievements? That's because there's 1 hidden achievement. See if you can find it!_
