@@ -2,7 +2,6 @@
 - [Home](#Home)
 - [Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles)
   - [Normal Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#normal-damage-missiles)
-    - [A.N.T.](/ZeroniaServer/RocketRiders/wiki/ANT)
   - [Heavy Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#heavy-damage-missiles)
   - [Lightning Speed Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#lightning-speed-missiles)
   - [Special Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#special-missiles)
