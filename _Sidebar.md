@@ -102,6 +102,7 @@
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Tips">Tips</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Splash-Messages">Splash Messages</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Parkour">Parkour</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Missile-Display">Missile Display Area</a></li>
     </ul>
 </details>
 <details>
