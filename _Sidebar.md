@@ -44,7 +44,7 @@
             <details>
                 <summary><a href="/ZeroniaServer/RocketRiders/wiki/Missiles#special-missiles">Special Missiles</a></summary>
                 <ul>
-                    <li><a href="/ZeroniaServer/RocketRiders/wiki/Broadsword">Auxiliary</a></li>
+                    <li><a href="/ZeroniaServer/RocketRiders/wiki/Broadsword">Broadsword</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Bullet">Bullet</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Duplex">Duplex</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Hypersonic">Hypersonic</a></li>
