@@ -24,7 +24,7 @@ These deal the most damage of any missiles (besides [Special Missiles](#special-
 
 ## Lightning Speed Missiles
 These travel faster than any missiles (besides the [Hypersonic](/ZeroniaServer/RocketRiders/wiki/Hypersonic)) in the game, at the cost of being harder to deploy and ride successfully.
-- [Hurricane](/ZeroniaServer/RocketRiders/wiki/Hurricane) - Bears much resemblance to the Lightning from _Missile Wars_, but features a little more TNT and a tighter design.
+- [Hurricane](/ZeroniaServer/RocketRiders/wiki/Hurricane) - Bears much resemblance to the Lightning from _Missile Wars_, but features more TNT and a tighter design.
 - [Thunderbolt](/ZeroniaServer/RocketRiders/wiki/Thunderbolt) - Breaking too much TNT may stop this missile, but its length and 2x2 form factor make it comparably easier to ride.
 
 ## Special Missiles
