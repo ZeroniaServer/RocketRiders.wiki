@@ -1,4 +1,6 @@
-Rocket Riders currently has **5 new gamemodes** (in addition to the standard [Normal Mode](/ZeroniaServer/RocketRiders/wiki/Normal-Mode)) which bring new gameplay objectives and challenges to the table so the game always stays exciting! Click on the links below to learn more about what each gamemode has to offer.
+Rocket Riders currently has **5 new gamemodes** (in addition to the standard [Normal Mode](/ZeroniaServer/RocketRiders/wiki/Normal-Mode)) which bring new gameplay objectives and challenges to the table so the game always stays exciting!
+
+Click on the links below to learn more about what each gamemode has to offer.
 
 - [Normal Mode](/ZeroniaServer/RocketRiders/wiki/Normal-Mode)
 - [Powerups Mode](/ZeroniaServer/RocketRiders/wiki/Powerups-Mode)
