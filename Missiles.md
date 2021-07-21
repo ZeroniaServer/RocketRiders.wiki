@@ -12,13 +12,13 @@ These are neither as fast as Lightning Speed Missiles nor as destructive as Heav
 - [Elder Guardian](/ZeroniaServer/RocketRiders/wiki/Elder-Guardian) - An upgrade from the Guardian in _Missile Wars_, the Elder Guardian is bigger and covers the TNT better.
 - [Gemini](/ZeroniaServer/RocketRiders/wiki/Gemini) - A twin missile. If one side is stopped, the other side of the missile will keep going.
 - [Lifter](/ZeroniaServer/RocketRiders/wiki/Lifter) - Lifts its warhead up by 3 blocks when it hits an obstacle.
-- [Slasher](/ZeroniaServer/RocketRiders/wiki/Slasher) - A glass-encased missile with not much TNT. It can slash straight through Shields.
+- [Slasher](/ZeroniaServer/RocketRiders/wiki/Slasher) - A glass-encased missile with not much TNT. It can slash straight through [Shields](/ZeroniaServer/RocketRiders/wiki/Shields).
 - [TomaTwo](/ZeroniaServer/RocketRiders/wiki/TomaTwo) - A missile inspired by the Tomahawk from _Missile Wars_. This missile uses an observer engine.
 
 ## Heavy Damage Missiles
 These deal the most damage of any missiles (besides [Special Missiles](#special-missiles)) in the game, at the cost of being more dangerous to ride without disarming.
 - [Auxiliary](/ZeroniaServer/RocketRiders/wiki/Auxiliary) - This missile has 6 trigger TNT in it, making it risky to defuse.
-- [Juggerbuster](/ZeroniaServer/RocketRiders/wiki/Juggerbuster) - This missile has the power of a Juggernaut plus the ability to bust through Shields.
+- [Juggerbuster](/ZeroniaServer/RocketRiders/wiki/Juggerbuster) - This missile has the power of a Juggernaut plus the ability to bust through [Shields](/ZeroniaServer/RocketRiders/wiki/Shield).
 - [Rifter](/ZeroniaServer/RocketRiders/wiki/Rifter) - An observer engine missile with plenty of TNT to blow up a portal.
 - [Warhead](/ZeroniaServer/RocketRiders/wiki/Warhead) - A Juggernaut-style missile. When it hits a wall, a piston will cover up the trigger TNT.
 
@@ -31,5 +31,5 @@ These travel faster than any missiles (besides the [Hypersonic](/ZeroniaServer/R
 These missiles are available exclusively in [Powerups Mode](/ZeroniaServer/RocketRiders/wiki/Powerups-Mode) and [Swap Mode](/ZeroniaServer/RocketRiders/wiki/Swap-Mode), as they are each too overpowered for general gameplay.
 - [Broadsword](/ZeroniaServer/RocketRiders/wiki/Broadsword) - A fast and powerful missile that bombs a lot of TNT. It's like three swords combined!
 - [Bullet](/ZeroniaServer/RocketRiders/wiki/Bullet) - With 44 TNT, 12 of which being triggers, the Bullet makes all missiles look like an [A.N.T.](/ZeroniaServer/RocketRiders/wiki/A.N.T.)
-- [Duplex](/ZeroniaServer/RocketRiders/wiki/Duplex) - Like a ShieldBuster, but instead of going through a Shield, it will blow it up and keep on flying.
+- [Duplex](/ZeroniaServer/RocketRiders/wiki/Duplex) - Like a ShieldBuster, but instead of going through a [Shield](/ZeroniaServer/RocketRiders/wiki/Shield), it will blow it up and keep on flying.
 - [Hypersonic](/ZeroniaServer/RocketRiders/wiki/Hypersonic) - The fastest missile in the game. It might be very hard to get on this one!
