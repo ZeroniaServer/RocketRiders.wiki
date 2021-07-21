@@ -1,4 +1,4 @@
-## 🚀 Welcome to the Rocket Riders Wiki! 🚀 [WORK IN PROGRESS]
+## 🚀 Welcome to the Rocket Riders Wiki! 🚀
 
 Rocket Riders is a reimagination of Sethbling and Cubehamster's _Missile Wars_ (2014), featuring all new missiles, utility items, custom achievements, challenging gamemodes and modifiers, and tons more ways to customize your gameplay!
 
