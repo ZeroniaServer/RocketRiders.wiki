@@ -6,4 +6,4 @@ This is a comprehensive resource for official information about all of the conte
 
 Click on individual pages/categories in the Table of Contents on the right to learn more about each part of the game!
 
-<div align="center"><img src="https://i.imgur.com/cHLx3BI.png" alt="RR Logo" /></div>
+<div align="center"><a href="https://www.planetminecraft.com/project/rocket-riders/"><img src="https://i.imgur.com/7Tq8eeJ.png" alt="PMC logo" /></a><img src="https://i.imgur.com/uqw4cwU.png" alt="RR Logo" /><a href="https://cubekrowd.net/"><img src="https://i.imgur.com/1IgxqwF.png" alt="CK Logo" /></a></div>
