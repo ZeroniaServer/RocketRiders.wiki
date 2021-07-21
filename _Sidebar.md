@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Home](#Home)
+- [Home](/ZeroniaServer/RocketRiders/wiki/Home)
 - [Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles)
   - [Normal Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#normal-damage-missiles)
   - [Heavy Damage Missiles](/ZeroniaServer/RocketRiders/wiki/Missiles#heavy-damage-missiles)
