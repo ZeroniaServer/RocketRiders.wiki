@@ -7,4 +7,4 @@ This is a comprehensive resource for official information about all of the conte
 Click on individual pages/categories in the sidebar on the right to learn more about each part of the game!
 
 <br></br>
-![RR Logo](https://i.imgur.com/lkCXvYM.png)
+![RR Logo](https://i.imgur.com/cHLx3BI.png)
