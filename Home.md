@@ -1,4 +1,4 @@
-![RR Logo](https://i.imgur.com/JKCsko5.png)
+![RR Logo](https://i.imgur.com/3k1nPtb.png)
 
 ## Welcome to the Rocket Riders Wiki!
 
