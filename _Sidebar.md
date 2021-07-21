@@ -90,8 +90,7 @@
     <ul>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Achievements#easy-achievements">Easy Achievements</a>
         </li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/Achievements#medium-achievements">Medium
-                Achievements</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Achievements#medium-achievements">Medium Achievements</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Achievements#hard-achievements">Hard Achievements</a>
         </li>
     </ul>
