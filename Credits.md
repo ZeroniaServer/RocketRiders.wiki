@@ -1,7 +1,8 @@
 Giving credits to the players who helped make this project the best it could be.
 
 ### Development
-YZEROgame, Evtema3, and Chronos22 (Server: JohnStar128, TraksAG, Llewv)
+YZEROgame, Evtema3, and Chronos22
+(Server Adaptation: JohnStar128, TraksAG, Llewv)
 
 ### Missile Design
 Chronos22, Rubix\_One, HolyToiletPaper, 69thAmendment, IndigoLaser, samnrad, Evtema3, YZEROgame
