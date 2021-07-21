@@ -6,7 +6,7 @@ Each category is listed below along with all the missiles in them. Click on the 
 These are neither as fast as Lightning Speed Missiles nor as destructive as Heavy Damage Missiles; just somewhere in between. There are 10 missiles in this category:
 - [A.N.T.](/ZeroniaServer/RocketRiders/wiki/A.N.T.) - Stands for Almost No TNT. It is one of the smallest functional missiles, made with only two TNT blocks.
 - [Blade](/ZeroniaServer/RocketRiders/wiki/Blade) - A sword-shaped missile. Breaking the slime block on the side will drop down 3 bomber TNT below it.
-- [Catapult](/ZeroniaServer/RocketRiders/wiki/Catapult) - Once it contacts a wall, it launches 2 TNT blocks out. You can also launch TNT by breaking the back slime block. Watch out!
+- [Catapult](/ZeroniaServer/RocketRiders/wiki/Catapult) - Once it contacts a wall, it launches 2 TNT blocks out. You can also launch TNT by breaking the back slime block.
 - [Chronullifier](/ZeroniaServer/RocketRiders/wiki/Chronullifier) - Uses a unique observer engine with the same speed as non-observer engines.
 - [Citadel](/ZeroniaServer/RocketRiders/wiki/Citadel) - Good for surprise attacks. You can climb inside the missile using the trapdoor on top of it.
 - [Elder Guardian](/ZeroniaServer/RocketRiders/wiki/Elder-Guardian) - An upgrade from the original Guardian in _Missile Wars_, the Elder Guardian is bigger and covers the TNT better.
