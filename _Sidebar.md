@@ -24,7 +24,7 @@
 - [Modification Room](/ZeroniaServer/RocketRiders/wiki/Modification-Room)
   - [Modifiers](/ZeroniaServer/RocketRiders/wiki/Modifiers)
   - [Game Rules](/ZeroniaServer/RocketRiders/wiki/Game-Rules)
-  - [Item Selection](/ZeroniaServer/RocketRiders/wiki/Game-Categories)
+  - [Item Selection](/ZeroniaServer/RocketRiders/wiki/Item-Selection)
   - [Base Customizer](/ZeroniaServer/RocketRiders/wiki/Base-Customizer)
 - [Achievements](/ZeroniaServer/RocketRiders/wiki/Achievements)
 - [Parkour](/ZeroniaServer/RocketRiders/wiki/Parkour)
