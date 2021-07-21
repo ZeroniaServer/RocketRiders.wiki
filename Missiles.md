@@ -30,6 +30,6 @@ These travel faster than any missiles (besides the [Hypersonic](/ZeroniaServer/R
 ## Special Missiles
 These missiles are available exclusively in [Powerups Mode](/ZeroniaServer/RocketRiders/wiki/Powerups-Mode) and [Swap Mode](/ZeroniaServer/RocketRiders/wiki/Swap-Mode), as they are each too overpowered for general gameplay.
 - [Broadsword](/ZeroniaServer/RocketRiders/wiki/Broadsword) - A fast and powerful missile that bombs a lot of TNT. It's like three swords combined!
-- [Bullet](/ZeroniaServer/RocketRiders/wiki/Bullet) - With 44 TNT, 12 of which being triggers, the Bullet makes all missiles look like an [A.N.T.](/ZeroniaServer/RocketRiders/wiki/A.N.T.)!
-- [Duplex](/ZeroniaServer/RocketRiders/wiki/Duplex) - Like a ShieldBuster, but takes a more creative approach. Instead of going through a Shield, it will blow it up and keep on flying.
+- [Bullet](/ZeroniaServer/RocketRiders/wiki/Bullet) - With 44 TNT, 12 of which being triggers, the Bullet makes all missiles look like an [A.N.T.](/ZeroniaServer/RocketRiders/wiki/A.N.T.)
+- [Duplex](/ZeroniaServer/RocketRiders/wiki/Duplex) - Like a ShieldBuster, but instead of going through a Shield, it will blow it up and keep on flying.
 - [Hypersonic](/ZeroniaServer/RocketRiders/wiki/Hypersonic) - The fastest missile in the game. It might be very hard to get on this one!
