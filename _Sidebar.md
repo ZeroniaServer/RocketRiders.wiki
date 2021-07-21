@@ -27,6 +27,7 @@
   - [Item Selection](/ZeroniaServer/RocketRiders/wiki/Item-Selection)
   - [Base Customizer](/ZeroniaServer/RocketRiders/wiki/Base-Customizer)
 - [Achievements](/ZeroniaServer/RocketRiders/wiki/Achievements)
+- [Tutorial](/ZeroniaServer/RocketRiders/wiki/Tutorial)
 - [Parkour](/ZeroniaServer/RocketRiders/wiki/Parkour)
 - [Technology](/ZeroniaServer/RocketRiders/wiki/Technology)
   - [Operator Functions](/ZeroniaServer/RocketRiders/wiki/Operator-Functions)
