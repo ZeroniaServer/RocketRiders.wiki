@@ -16,7 +16,7 @@ These are neither as fast as Lightning Speed Missiles nor as destructive as Heav
 - [TomaTwo](/ZeroniaServer/RocketRiders/wiki/TomaTwo) - A missile inspired by the Tomahawk from _Missile Wars_. This missile uses an observer engine.
 
 ## Heavy Damage Missiles
-These deal the most damage of any missiles (besides [Special Missiles](#Special Missiles)) in the game, at the cost of being more dangerous to ride without disarming.
+These deal the most damage of any missiles (besides [Special Missiles](#special-missiles)) in the game, at the cost of being more dangerous to ride without disarming.
 - [Auxiliary](/ZeroniaServer/RocketRiders/wiki/Auxiliary) - This missile has 6 trigger TNT in it, making it risky to defuse.
 - [Juggerbuster](/ZeroniaServer/RocketRiders/wiki/Juggerbuster) - This missile has the power of a Juggernaut plus the ability to bust through Shields.
 - [Rifter](/ZeroniaServer/RocketRiders/wiki/Rifter) - An observer engine missile with plenty of TNT to blow up a portal.
