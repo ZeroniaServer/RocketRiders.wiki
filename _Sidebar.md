@@ -7,7 +7,7 @@
             <details>
                 <summary><a href="/ZeroniaServer/RocketRiders/wiki/Missiles#normal-damage-missiles">Normal Damage Missiles</a></summary>
                 <ul>
-                    <li><a href="/ZeroniaServer/RocketRiders/wiki/ANT">A.N.T</a></li>
+                    <li><a href="/ZeroniaServer/RocketRiders/wiki/A.N.T.">A.N.T</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Blade">Blade</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Catapult">Catapult</a></li>
                     <li><a href="/ZeroniaServer/RocketRiders/wiki/Chronullifier">Chronullifier</a></li>
