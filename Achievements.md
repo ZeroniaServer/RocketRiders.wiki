@@ -34,7 +34,7 @@ Rocket Riders has **38\* custom achievements** to earn as you play! Below is a c
 ## Hard Achievements
 - **A Whole New World**: Ride a missile with another teammate at or above Y=160.
 - **Ballet Dancer**: Sprint and jump for the entire game.
-- **Blocks into Bits**: Kill 10 players (all-time) by hitting them directly with a [Fireball]/ZeroniaServer/RocketRiders/wiki/Fireball).
+- **Blocks into Bits**: Kill 10 players (all-time) by hitting them directly with a [Fireball](/ZeroniaServer/RocketRiders/wiki/Fireball).
 - **Ground Bound**: Do not jump in a game at all and win.
 - **Inaccurate but Committed**: Ride a missile to the world border.
 - **Moonwalker**: Walk backwards for the entire game.
