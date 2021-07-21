@@ -14,4 +14,6 @@ The A.N.T. has the special properties of traveling at "medium speed" (2.2 m/s), 
 
 **Category**: Normal
 
-**Created by:** Evtema3 (based on Wout12345 and G4me4u's 11-block TNT missile)
+**Created by:** Evtema3 (based on [Wout12345 and G4me4u's 11-block TNT missile](https://www.youtube.com/watch?v=DBqGwnsqWuQ))
+
+**Tutorial:** https://www.youtube.com/watch?v=f5gupUaX1SE
