@@ -29,6 +29,7 @@
 - [Achievements](/ZeroniaServer/RocketRiders/wiki/Achievements)
 - [Parkour](/ZeroniaServer/RocketRiders/wiki/Parkour)
 - [Technology](/ZeroniaServer/RocketRiders/wiki/Technology)
+  - [Operator Functions](/ZeroniaServer/RocketRiders/wiki/Operator-Functions)
   - [Item RNG](/ZeroniaServer/RocketRiders/wiki/Item-RNG)
   - [Missile Spawning](/ZeroniaServer/RocketRiders/wiki/Missile-Spawning)
   - [Arena Clearing](/ZeroniaServer/RocketRiders/wiki/Arena-Clearing)
