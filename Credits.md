@@ -19,7 +19,7 @@ CubeKrowd Build Team (Bardonius, hugoatlas, TrekStone, HolyToiletPaper)
 vdvman1, Onnowhere, Tryashtar, PingiPuck, DarkKronicle, iRobo, Maxaxik, TheDestruc7i0n, misode, dragonmaster95, Red\_Bones, Cloud Wolf, Miolith, kcor\_noved, WubbiConcepts, and the Minecraft Commands Community
 
 ### Server Support
-CubeKrowd, MauveCraft, Toul\_, LogicBugs, iRobo, Minehut, Server.pro, Aternos
+CubeKrowd, MauveCraft, Unofficial Ranked Missile Wars, Toul\_, LogicBugs, iRobo, Minehut, Server.pro, Aternos
 
 ### Promotional Material
 Yllva, Toul\_, Blocky
