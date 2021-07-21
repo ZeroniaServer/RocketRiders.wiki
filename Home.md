@@ -5,3 +5,6 @@ Rocket Riders is a reimagination of Sethbling and Cubehamster's _Missile Wars_ (
 This is a comprehensive resource for official information about all of the content Rocket Riders has to offer.
 
 Click on individual pages/categories in the sidebar on the right to learn more about each part of the game!
+
+<br></br>
+![RR Logo](https://i.imgur.com/lkCXvYM.png)
