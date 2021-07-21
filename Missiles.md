@@ -1,6 +1,6 @@
 Rocket Riders features **20 all new, community-made missiles**. The missiles are divided into four categories, ranging in speed, explosive power, and availability in certain [gamemodes](/ZeroniaServer/RocketRiders/wiki/Gamemodes).
 
-Each category is listed below along with all the missiles in them. Click on the name of the missile to see more information about it!
+Each category is listed below along with all the missiles in them. Click on the name of each missile to see more information about it!
 
 ## Normal Damage Missiles
 These are neither as fast as Lightning Speed Missiles nor as destructive as Heavy Damage Missiles; just somewhere in between. There are 10 missiles in this category:
