@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/FrK95ypVTQg/0.jpg)](http://www.youtube.com/watch?v=FrK95ypVTQg "Rocket Riders Showcase - The A.N.T.")
+[![Rocket Riders Showcase - The A.N.T.](http://img.youtube.com/vi/FrK95ypVTQg/0.jpg)](http://www.youtube.com/watch?v=FrK95ypVTQg "Rocket Riders Showcase - The A.N.T.")
 
 The A.N.T. stands for Almost No TNT. It is one of the smallest functional missiles in Minecraft, made with only two TNT blocks.
 
