@@ -60,8 +60,8 @@
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Fireball">Fireball</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Shield">Shield</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Obsidian-Shield">Obsidian Shield</a></li>
-        <li><a href="/ZeroniaServer/RocketRiders/wiki/Canopy">Canopy</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Vortex">Vortex</a></li>
+        <li><a href="/ZeroniaServer/RocketRiders/wiki/Canopy">Canopy</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Splash">Splash</a></li>
         <li><a href="/ZeroniaServer/RocketRiders/wiki/Nova-Rocket">Nova Rocket</a></li>
     </ul>
