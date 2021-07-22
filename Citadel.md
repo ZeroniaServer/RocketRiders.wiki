@@ -2,7 +2,7 @@
 
 The Citadel is good for surprise attacks. You can climb inside the missile using the trapdoor on top of it.
 
-Its special properties are that it travels at "medium speed", has a passenger compartment, is waterproof, and is nearly impossible to defuse once it detonates.
+Its special properties are that it has a passenger compartment, is waterproof, and is nearly impossible to defuse once it detonates.
 
 **TNT Count:** 16
 
