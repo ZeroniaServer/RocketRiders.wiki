@@ -7,5 +7,3 @@ An upgrade from the original Guardian in *Missile Wars*, the Elder Guardian is b
 Its special properties are that it is resistant to arrows, has bombing functionality, is waterproof, and is nearly impossible to defuse once it detonates.
 
 **Tutorial:** https://www.youtube.com/watch?v=eQtDHlQ8tw4
-
-
