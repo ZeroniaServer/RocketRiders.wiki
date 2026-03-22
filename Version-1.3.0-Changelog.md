@@ -383,7 +383,7 @@ We have added some new features in this update so Rocket Riders server operators
   - Wins/losses are not tracked until the final round of 1v1 Duel Mode games.  
 - Lock the Modification Room for any player not on the Developer team via the following command: `/function admin:lock_modification_room`  
   - This can be un-done via `/function admin:unlock_modification_room`  
-- Disable random start/lose/win splash messages via the following command: `/function game:disable_splash_messages`  
+- Disable random start/lose/win splash messages via the following command: `/function admin:disable_splash_messages`  
   - They can be re-enabled via `/function admin:enable_splash_messages`  
 - Disable all game titles via the following command: `/function admin:disable_titles`  
   - This affects random start/lose/win splashes as well, regardless of the above setting.  
